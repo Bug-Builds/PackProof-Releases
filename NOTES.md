@@ -1,0 +1,1 @@
+PackProof 1.5 adds automatic update notifications, signed APK downloads and nine timestamp positions. The new compact clock defaults to bottom center with extra margin. Install this version separately from 1.4 and allow notifications. Your existing gallery files remain on the phone.

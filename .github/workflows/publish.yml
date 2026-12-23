@@ -1,0 +1,28 @@
+name: Publish signed Android release
+on:
+  push:
+    branches: [main]
+    paths: [release.json]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish only a verified PackProof binary
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          export PATH="$ANDROID_HOME/build-tools/36.0.0:$ANDROID_HOME/build-tools/35.0.0:$PATH"
+          version=$(jq -r .version release.json)
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          digest=$(jq -r .sha256 release.json)
+          cat binary/part-* > PackProof.apk
+          echo "$digest  PackProof.apk" | sha256sum -c -
+          apksigner verify --print-certs PackProof.apk > certificate
+          grep -Fx 'Signer #1 certificate SHA-256 digest: bab294f0c1a33fde1ae3554e2d38a2ebdba988f3823b1ec14953b9474c238919' certificate
+          aapt2 dump badging PackProof.apk > details
+          grep -F "package: name='com.packproof.mobile'" details | grep -F "versionName='$version'"
+          gh release create "v$version" PackProof.apk --title "PackProof $version" --notes-file NOTES.md --latest
