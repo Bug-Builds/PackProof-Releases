@@ -1,1 +1,1 @@
-PackProof 1.5 adds automatic update notifications, signed APK downloads and nine timestamp positions. The new compact clock defaults to bottom center with extra margin. Install this version separately from 1.4 and allow notifications. Your existing gallery files remain on the phone.
+PackProof 1.5.1 improves linear barcode detection and adds an offline backup scanner. QR scanning is off by default. Enable Scan QR codes in Settings → Capture. Linear barcodes take priority when both are visible. Your existing gallery files remain on the phone.
