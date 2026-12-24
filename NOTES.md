@@ -1,1 +1,3 @@
-PackProof 1.5.1 improves linear barcode detection and adds an offline backup scanner. QR scanning is off by default. Enable Scan QR codes in Settings → Capture. Linear barcodes take priority when both are visible. Your existing gallery files remain on the phone.
+Recording starts immediately. Hold the label steady until the green check appears. By default the beep and vibration wait for 1.5 seconds of recorded video. Scanning for the next order resumes after confirmation.
+
+Change the delay in Settings → Alerts & sounds → Confirmation delay. Choose Instant, 0.5, 1, 1.5, 2 or 3 seconds.
