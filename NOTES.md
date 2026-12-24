@@ -1,3 +1,3 @@
-Recording starts immediately. Hold the label steady until the green check appears. By default the beep and vibration wait for 1.5 seconds of recorded video. Scanning for the next order resumes after confirmation.
+In Return Opening, tap Wrong Product before scanning the next parcel or pressing Stop. The full AWB video goes to Movies/PackProof-Claims. Tap again to undo. Each new parcel starts unmarked.
 
-Change the delay in Settings → Alerts & sounds → Confirmation delay. Choose Instant, 0.5, 1, 1.5, 2 or 3 seconds.
+Use History → Filters → Claims only to find flagged returns. Normal recordings stay in Movies/PackProof.
