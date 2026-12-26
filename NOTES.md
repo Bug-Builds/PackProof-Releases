@@ -1,3 +1,3 @@
-The fixed scan box is removed. Scan a horizontal or vertical label with the camera in either orientation. For mounted phones, enable Settings → Capture → Lock landscape.
+Restored the fixed portrait interface. Turning the phone no longer rotates the controls. The previous landscape setting is removed and ignored.
 
-When recording, bring the next label close and hold it steady for about half a second. Small codes are filtered to reduce accidental switches. Wait for the usual confirmation before moving the label.
+There is no scan box. The camera can read horizontal and vertical barcodes across the preview. Keep the next AWB close and steady until confirmation.
