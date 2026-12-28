@@ -1,3 +1,3 @@
-Restored the fixed portrait interface. Turning the phone no longer rotates the controls. The previous landscape setting is removed and ignored.
+Choose Order Packing or Return Opening on the home screen. Check phone and Drive status in History and see storage usage in Cloud Backup. New uploads use AWB filenames, with a separate folder for claims. Optional cleanup moves older backups to Drive trash after 30 days.
 
-There is no scan box. The camera can read horizontal and vertical barcodes across the preview. Keep the next AWB close and steady until confirmation.
+Install over your existing app to keep local records.
