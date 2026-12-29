@@ -1,3 +1,3 @@
-Choose Order Packing or Return Opening on the home screen. Check phone and Drive status in History and see storage usage in Cloud Backup. New uploads use AWB filenames, with a separate folder for claims. Optional cleanup moves older backups to Drive trash after 30 days.
+Improved barcode detection during recording. Rapid batch now reads smaller labels and tolerates a brief missed frame while focusing. A new AWB must still be confirmed before switching videos. Keep just one parcel barcode in view.
 
-Install over your existing app to keep local records.
+Install over your existing app to keep your local history.
